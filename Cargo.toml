@@ -1,0 +1,8 @@
+[package]
+name = "comp_phys_sem_demo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+burn = { version = "0.20", features = ["train", "ndarray"] }
+plotters = "0.3"
